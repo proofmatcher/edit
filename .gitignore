@@ -5,8 +5,8 @@ node_modules
 .nitro
 .cache
 .output
-.env
 dist
 .eslintcache
 docs/.vitepress/.temp
 result
+config.bat

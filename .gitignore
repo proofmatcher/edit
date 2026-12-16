@@ -6,7 +6,6 @@ node_modules
 .nitro
 .cache
 .output
-.env
 dist
 .eslintcache
 docs/.vitepress/.temp
@@ -17,3 +16,4 @@ docs/public/single-page.md
 package-lock.json
 __pycache__/
 *.pyc
+config.bat
